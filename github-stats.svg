@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="320" viewBox="0 0 720 320" role="img" aria-labelledby="title">
+  <title id="title">GitHub activity: 914 total contributions (Since Oct 2020), 385 past 12 months (Contributions), 140 best month (Dec 2025)</title>
+  <style>
+    .pulse { transform-box: fill-box; transform-origin: center; }
+    @media (prefers-reduced-motion: no-preference) {
+      .rise { animation: rise .7s cubic-bezier(.2,.7,.2,1) both; }
+      .draw { animation: draw 1.8s cubic-bezier(.65,0,.35,1) .35s both; }
+      .fade { animation: fade .9s ease-out 1.2s both; }
+      .pop { animation: fade .4s ease-out 2s both; }
+      .pulse { animation: pulse 2.4s ease-out 2.2s infinite both; }
+    }
+    @keyframes rise { from { opacity: 0; transform: translateY(8px); } }
+    @keyframes draw { from { stroke-dashoffset: 1; } }
+    @keyframes fade { from { opacity: 0; } }
+    @keyframes pulse { from { transform: scale(.5); opacity: .9; } to { transform: scale(2.2); opacity: 0; } }
+  </style>
+  <defs>
+    <clipPath id="card"><rect width="720" height="320" rx="12" /></clipPath>
+    <radialGradient id="glow-purple" cx="100%" cy="0%" r="70%">
+      <stop offset="0" stop-color="#6D4AFF" stop-opacity=".28" />
+      <stop offset="1" stop-color="#6D4AFF" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow-lime" cx="0%" cy="100%" r="60%">
+      <stop offset="0" stop-color="#CDF542" stop-opacity=".10" />
+      <stop offset="1" stop-color="#CDF542" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#CDF542" stop-opacity=".30" />
+      <stop offset="1" stop-color="#CDF542" stop-opacity="0" />
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity=".035" />
+    </pattern>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="720" height="320" fill="#09090B" />
+    <rect width="720" height="320" fill="url(#grid)" />
+    <rect width="720" height="320" fill="url(#glow-purple)" />
+    <rect width="720" height="320" fill="url(#glow-lime)" />
+  </g>
+  <rect x=".5" y=".5" width="719" height="319" rx="11.5" fill="none" stroke="#27272A" />
+
+  <circle cx="40" cy="40" r="8" fill="#CDF542" fill-opacity=".22" />
+  <circle cx="40" cy="40" r="3.5" fill="#CDF542" />
+  <text x="56" y="44" fill="#D4D4D8" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="12" letter-spacing="3">GITHUB ACTIVITY</text>
+  <text x="684" y="44" text-anchor="end" fill="#71717A" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10" letter-spacing="2">INCL. PRIVATE REPOS</text>
+  
+  <g class="rise" style="animation-delay:0.1s">
+    <text x="36" y="122" fill="#FAFAFA" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-1.5">914</text>
+    <text x="36" y="146" fill="#A1A1AA" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.6">TOTAL CONTRIBUTIONS</text>
+    <text x="36" y="164" fill="#71717A" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Since Oct 2020</text>
+  </g><line x1="252" y1="84" x2="252" y2="166" stroke="#27272A" />
+  <g class="rise" style="animation-delay:0.2s">
+    <text x="276" y="122" fill="#FAFAFA" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-1.5">385</text>
+    <text x="276" y="146" fill="#A1A1AA" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.6">PAST 12 MONTHS</text>
+    <text x="276" y="164" fill="#71717A" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Contributions</text>
+  </g><line x1="468" y1="84" x2="468" y2="166" stroke="#27272A" />
+  <g class="rise" style="animation-delay:0.30000000000000004s">
+    <text x="492" y="122" fill="#FAFAFA" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-1.5">140</text>
+    <text x="492" y="146" fill="#A1A1AA" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.6">BEST MONTH</text>
+    <text x="492" y="164" fill="#71717A" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Dec 2025</text>
+  </g>
+
+  <text x="36" y="194" fill="#52525B" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.6">CONTRIBUTIONS OVER TIME</text>
+  <line x1="61.9" y1="200" x2="61.9" y2="274" stroke="#27272A" stroke-dasharray="2 4" />
+  <text x="61.9" y="298" text-anchor="middle" fill="#52525B" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10" letter-spacing="1">2021</text>
+  <line x1="165.6" y1="200" x2="165.6" y2="274" stroke="#27272A" stroke-dasharray="2 4" />
+  <text x="165.6" y="298" text-anchor="middle" fill="#52525B" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10" letter-spacing="1">2022</text>
+  <line x1="269.3" y1="200" x2="269.3" y2="274" stroke="#27272A" stroke-dasharray="2 4" />
+  <text x="269.3" y="298" text-anchor="middle" fill="#52525B" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10" letter-spacing="1">2023</text>
+  <line x1="373" y1="200" x2="373" y2="274" stroke="#27272A" stroke-dasharray="2 4" />
+  <text x="373" y="298" text-anchor="middle" fill="#52525B" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10" letter-spacing="1">2024</text>
+  <line x1="476.6" y1="200" x2="476.6" y2="274" stroke="#27272A" stroke-dasharray="2 4" />
+  <text x="476.6" y="298" text-anchor="middle" fill="#52525B" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10" letter-spacing="1">2025</text>
+  <line x1="580.3" y1="200" x2="580.3" y2="274" stroke="#27272A" stroke-dasharray="2 4" />
+  <text x="580.3" y="298" text-anchor="middle" fill="#52525B" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10" letter-spacing="1">2026</text>
+  <line x1="36" y1="274" x2="684" y2="274" stroke="#27272A" />
+  <path class="fade" d="M36,270.7 C38.9,270.5 41.8,270.2 44.6,270.2 C47.5,270.2 50.4,270.2 53.3,270.2 C56.2,270.2 59,270.2 61.9,270.2 C64.8,270.2 67.7,270.2 70.6,270.2 C73.4,270.2 76.3,270.1 79.2,270.1 C82.1,270.1 85,270.1 87.8,270.1 C90.7,270.1 93.6,270 96.5,270 C99.4,270 102.2,269.9 105.1,269.9 C108,269.9 110.9,269.9 113.8,269.9 C116.6,269.9 119.5,269.9 122.4,269.9 C125.3,269.9 128.2,269.9 131,269.9 C133.9,269.9 136.8,269.9 139.7,269.9 C142.6,269.9 145.4,269.9 148.3,269.9 C151.2,269.9 154.1,269.9 157,269.9 C159.8,269.9 162.7,269.9 165.6,269.9 C168.5,269.9 171.4,269.9 174.2,269.9 C177.1,269.9 180,269.9 182.9,269.9 C185.8,269.9 188.6,269.9 191.5,269.9 C194.4,269.9 197.3,269.9 200.2,269.9 C203,269.9 205.9,269.9 208.8,269.9 C211.7,269.9 214.6,269.9 217.4,269.9 C220.3,269.9 223.2,269.9 226.1,269.9 C229,269.9 231.8,269.9 234.7,269.9 C237.6,269.9 240.5,269.9 243.4,269.9 C246.2,269.9 249.1,269.9 252,269.9 C254.9,269.9 257.8,269.9 260.6,269.9 C263.5,269.9 266.4,269.8 269.3,269.8 C272.2,269.8 275,269.8 277.9,269.8 C280.8,269.8 283.7,269.8 286.6,269.8 C289.4,269.8 292.3,269.8 295.2,269.8 C298.1,269.8 301,269.8 303.8,269.8 C306.7,269.8 309.6,269.8 312.5,269.8 C315.4,269.8 318.2,269.8 321.1,269.8 C324,269.8 326.9,268.4 329.8,268.4 C332.6,268.4 335.5,268.4 338.4,268.4 C341.3,268.4 344.2,268.4 347,268.4 C349.9,268.4 352.8,268.4 355.7,268.4 C358.6,268.4 361.4,268.4 364.3,268.4 C367.2,268.4 370.1,268.4 373,268.4 C375.8,268.4 378.7,268.4 381.6,268.4 C384.5,268.4 387.4,268.4 390.2,268.4 C393.1,268.4 396,268.4 398.9,268.4 C401.8,268.4 404.6,268.4 407.5,268.4 C410.4,268.4 413.3,268.4 416.2,268.4 C419,268.4 421.9,267.9 424.8,267.9 C427.7,267.9 430.6,267.9 433.4,267.9 C436.3,267.9 439.2,267.7 442.1,267.5 C445,267.2 447.8,265.6 450.7,265.4 C453.6,265.3 456.5,265.2 459.4,265.1 C462.2,265.1 465.1,265 468,265 C470.9,265 473.8,265 476.6,265 C479.5,265 482.4,265 485.3,264.9 C488.2,264.9 491,264.6 493.9,264.3 C496.8,264 499.7,262.6 502.6,261.9 C505.4,261.3 508.3,260.8 511.2,260.2 C514.1,259.6 517,258.8 519.8,258.4 C522.7,258 525.6,257.7 528.5,257.4 C531.4,257.1 534.2,257 537.1,256.7 C540,256.5 542.9,256.4 545.8,255.8 C548.6,255.3 551.5,250.3 554.4,248.7 C557.3,247.1 560.2,246.9 563,245.1 C565.9,243.3 568.8,236.3 571.7,234.6 C574.6,233 577.4,231.8 580.3,231.3 C583.2,230.8 586.1,230.7 589,230.3 C591.8,229.8 594.7,228.6 597.6,227.8 C600.5,227 603.4,225.8 606.2,225.2 C609.1,224.6 612,224.1 614.9,223.9 C617.8,223.6 620.6,223.6 623.5,223.4 C626.4,223.2 629.3,221.8 632.2,221.8 C635,221.8 637.9,221.8 640.8,221.8 C643.7,221.8 646.6,221.2 649.4,220.6 C652.3,219.9 655.2,216.6 658.1,214.6 C661,212.5 663.8,209 666.7,208 C669.6,207 672.5,206 675.4,206 C678.2,206 681.1,206 684,206 L684,274 L36,274 Z" fill="url(#area)" />
+  <path class="draw" d="M36,270.7 C38.9,270.5 41.8,270.2 44.6,270.2 C47.5,270.2 50.4,270.2 53.3,270.2 C56.2,270.2 59,270.2 61.9,270.2 C64.8,270.2 67.7,270.2 70.6,270.2 C73.4,270.2 76.3,270.1 79.2,270.1 C82.1,270.1 85,270.1 87.8,270.1 C90.7,270.1 93.6,270 96.5,270 C99.4,270 102.2,269.9 105.1,269.9 C108,269.9 110.9,269.9 113.8,269.9 C116.6,269.9 119.5,269.9 122.4,269.9 C125.3,269.9 128.2,269.9 131,269.9 C133.9,269.9 136.8,269.9 139.7,269.9 C142.6,269.9 145.4,269.9 148.3,269.9 C151.2,269.9 154.1,269.9 157,269.9 C159.8,269.9 162.7,269.9 165.6,269.9 C168.5,269.9 171.4,269.9 174.2,269.9 C177.1,269.9 180,269.9 182.9,269.9 C185.8,269.9 188.6,269.9 191.5,269.9 C194.4,269.9 197.3,269.9 200.2,269.9 C203,269.9 205.9,269.9 208.8,269.9 C211.7,269.9 214.6,269.9 217.4,269.9 C220.3,269.9 223.2,269.9 226.1,269.9 C229,269.9 231.8,269.9 234.7,269.9 C237.6,269.9 240.5,269.9 243.4,269.9 C246.2,269.9 249.1,269.9 252,269.9 C254.9,269.9 257.8,269.9 260.6,269.9 C263.5,269.9 266.4,269.8 269.3,269.8 C272.2,269.8 275,269.8 277.9,269.8 C280.8,269.8 283.7,269.8 286.6,269.8 C289.4,269.8 292.3,269.8 295.2,269.8 C298.1,269.8 301,269.8 303.8,269.8 C306.7,269.8 309.6,269.8 312.5,269.8 C315.4,269.8 318.2,269.8 321.1,269.8 C324,269.8 326.9,268.4 329.8,268.4 C332.6,268.4 335.5,268.4 338.4,268.4 C341.3,268.4 344.2,268.4 347,268.4 C349.9,268.4 352.8,268.4 355.7,268.4 C358.6,268.4 361.4,268.4 364.3,268.4 C367.2,268.4 370.1,268.4 373,268.4 C375.8,268.4 378.7,268.4 381.6,268.4 C384.5,268.4 387.4,268.4 390.2,268.4 C393.1,268.4 396,268.4 398.9,268.4 C401.8,268.4 404.6,268.4 407.5,268.4 C410.4,268.4 413.3,268.4 416.2,268.4 C419,268.4 421.9,267.9 424.8,267.9 C427.7,267.9 430.6,267.9 433.4,267.9 C436.3,267.9 439.2,267.7 442.1,267.5 C445,267.2 447.8,265.6 450.7,265.4 C453.6,265.3 456.5,265.2 459.4,265.1 C462.2,265.1 465.1,265 468,265 C470.9,265 473.8,265 476.6,265 C479.5,265 482.4,265 485.3,264.9 C488.2,264.9 491,264.6 493.9,264.3 C496.8,264 499.7,262.6 502.6,261.9 C505.4,261.3 508.3,260.8 511.2,260.2 C514.1,259.6 517,258.8 519.8,258.4 C522.7,258 525.6,257.7 528.5,257.4 C531.4,257.1 534.2,257 537.1,256.7 C540,256.5 542.9,256.4 545.8,255.8 C548.6,255.3 551.5,250.3 554.4,248.7 C557.3,247.1 560.2,246.9 563,245.1 C565.9,243.3 568.8,236.3 571.7,234.6 C574.6,233 577.4,231.8 580.3,231.3 C583.2,230.8 586.1,230.7 589,230.3 C591.8,229.8 594.7,228.6 597.6,227.8 C600.5,227 603.4,225.8 606.2,225.2 C609.1,224.6 612,224.1 614.9,223.9 C617.8,223.6 620.6,223.6 623.5,223.4 C626.4,223.2 629.3,221.8 632.2,221.8 C635,221.8 637.9,221.8 640.8,221.8 C643.7,221.8 646.6,221.2 649.4,220.6 C652.3,219.9 655.2,216.6 658.1,214.6 C661,212.5 663.8,209 666.7,208 C669.6,207 672.5,206 675.4,206 C678.2,206 681.1,206 684,206" pathLength="1" stroke-dasharray="1" fill="none" stroke="#CDF542" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="pop">
+    <circle class="pulse" cx="684" cy="206" r="5" fill="#CDF542" fill-opacity=".35" />
+    <circle cx="684" cy="206" r="4.5" fill="#CDF542" stroke="#09090B" stroke-width="2" />
+  </g>
+  <text x="684" y="298" text-anchor="end" fill="#CDF542" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10" letter-spacing="1">NOW</text>
+</svg>
